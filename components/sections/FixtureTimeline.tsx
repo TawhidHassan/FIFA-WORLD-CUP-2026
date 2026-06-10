@@ -44,7 +44,7 @@ function TimelineCard({ f, index }: { f: Fixture; index: number }) {
         </div>
         <div className="flex items-center gap-2 text-xs text-white/50">
           <CalendarDays className="h-3.5 w-3.5" />
-          {parseDate(f.date).full} · {to12h(f.time)}
+          {parseDate(f.date).full} · {to12h(f.time)} · {f.venue}
         </div>
         <div className="mt-3 flex items-center justify-between gap-3">
           <div className="flex flex-1 items-center gap-2">

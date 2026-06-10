@@ -138,7 +138,7 @@ export function Countdown() {
         <Reveal delay={0.2} className="mt-10 text-center">
           <span className="inline-flex items-center gap-2 rounded-full glass px-5 py-2.5 text-sm text-white/70">
             <span className="h-2 w-2 animate-pulse rounded-full bg-gold" />
-            10 June 2026 · Group Stage begins · Final on {TOURNAMENT.finalLabel}
+            12 June 2026 · Group Stage begins · Final on {TOURNAMENT.finalLabel}
           </span>
         </Reveal>
       </div>

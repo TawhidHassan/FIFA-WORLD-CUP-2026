@@ -6,6 +6,7 @@ import { Menu, Trophy, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
+  { label: "Today", to: "#today" },
   { label: "Countdown", to: "#countdown" },
   { label: "Groups", to: "#groups" },
   { label: "Fixtures", to: "#timeline" },

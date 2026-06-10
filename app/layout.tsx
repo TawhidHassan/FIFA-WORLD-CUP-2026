@@ -85,7 +85,7 @@ function StructuredData() {
     name: TOURNAMENT.name,
     description:
       "The 23rd FIFA World Cup, the first hosted by three nations and featuring 48 teams.",
-    startDate: "2026-06-10",
+    startDate: "2026-06-12",
     endDate: "2026-07-19",
     sport: "Football",
     organizer: { "@type": "Organization", name: "FIFA" },

@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/sections/Hero";
+import { MatchdayToday } from "@/components/sections/MatchdayToday";
 import { Countdown } from "@/components/sections/Countdown";
 import { GroupExplorer } from "@/components/sections/GroupExplorer";
 import { FixtureTimeline } from "@/components/sections/FixtureTimeline";
@@ -17,6 +18,7 @@ export default function Home() {
       <Navbar />
       <main className="relative">
         <Hero />
+        <MatchdayToday />
         <Countdown />
         <GroupExplorer />
         <FixtureTimeline />

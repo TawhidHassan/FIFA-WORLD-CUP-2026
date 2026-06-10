@@ -17,10 +17,10 @@ export interface Fixture {
   group: GroupId;
   /** ISO date string in 2026, e.g. "2026-06-12" */
   date: string;
-  /** 24h time in Bangladesh Time (UTC+6) as printed on the poster */
+  /** 24h time in Bangladesh Time (UTC+6) as printed on the fixture table */
   time: string;
-  /** Human label exactly reflecting the poster (morning/dawn/night) */
-  timeLabel: string;
+  /** Host city / stadium for the match */
+  venue: string;
   homeCode: string;
   awayCode: string;
 }
